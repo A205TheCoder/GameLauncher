@@ -1,0 +1,24 @@
+{
+    "games": [
+        {
+            "id": "4e1dc672-f33b-4733-9192-54a00bc3a351",
+            "name": "Grand Theft Auto: The Trilogy – The Definitive Edition",
+            "description": "Experience three iconic GTA adventures across Liberty City, Vice City, and San Andreas in one definitive collection.",
+            "exe": "C:\\Games\\GTA - The Trilogy - DE\\Launcher.exe",
+            "logo": "C:\\Users\\parva\\PycharmProjects\\MyGameHub\\Assests\\GTA DE LOGO.jpg",
+            "poster": "C:\\Users\\parva\\PycharmProjects\\MyGameHub\\Assests\\GTA DE POSTER.jpg",
+            "favorite": true,
+            "played": true
+        },
+        {
+            "id": "e0561098-9aef-43b9-b45e-4989e3cf66a7",
+            "name": "Cyberpunk 2077",
+            "description": "Explore Night City as V, a mercenary caught in a dangerous world of corporations, crime, and cybernetic technology.",
+            "exe": "C:/Program Files (x86)/Steam/steamapps/common/Cyberpunk 2077/bin/x64/Cyberpunk2077.exe",
+            "logo": "C:/Users/parva/PycharmProjects/MyGameHub/Assests/CyberPunk Logo.jpg",
+            "poster": "C:/Users/parva/PycharmProjects/MyGameHub/Assests/CyberPunk Poster.jpg",
+            "favorite": false,
+            "played": false
+        }
+    ]
+}

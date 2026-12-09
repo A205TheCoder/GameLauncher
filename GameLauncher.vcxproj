@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{B5A0B780-AD25-4F55-A5A8-64A02C9144F1}</ProjectGuid>
+    <Keyword>MakeFileProj</Keyword>
+    <RootNamespace>GameLauncher</RootNamespace>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup>
+    <NMakeBuildCommandLine>call "$(ProjectDir)build-vs.cmd" $(Configuration) build</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>call "$(ProjectDir)build-vs.cmd" $(Configuration) rebuild</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>call "$(ProjectDir)build-vs.cmd" $(Configuration) clean</NMakeCleanCommandLine>
+    <NMakeOutput>$(ProjectDir)build-vs\$(Configuration)\GameLauncher.exe</NMakeOutput>
+    <NMakeIncludeSearchPath>C:\Qt\6.12.1\mingw_64\include;C:\Qt\6.12.1\mingw_64\include\QtCore;C:\Qt\6.12.1\mingw_64\include\QtGui;C:\Qt\6.12.1\mingw_64\include\QtWidgets;C:\Qt\6.12.1\mingw_64\include\QtQml;C:\Qt\6.12.1\mingw_64\include\QtQuick;C:\Qt\6.12.1\mingw_64\include\QtQuickControls2;C:\Qt\6.12.1\mingw_64\mkspecs\win32-g++;$(NMakeIncludeSearchPath)</NMakeIncludeSearchPath>
+    <LocalDebuggerCommand>$(NMakeOutput)</LocalDebuggerCommand>
+    <LocalDebuggerWorkingDirectory>$(ProjectDir)build-vs\$(Configuration)</LocalDebuggerWorkingDirectory>
+    <LocalDebuggerEnvironment>PATH=C:\Qt\6.12.1\mingw_64\bin;C:\Qt\Tools\mingw1510_64\bin;%PATH%</LocalDebuggerEnvironment>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <NMakePreprocessorDefinitions>QT_CORE_LIB;QT_GUI_LIB;QT_WIDGETS_LIB;QT_QML_LIB;QT_QUICK_LIB;QT_QUICKCONTROLS2_LIB;UNICODE;_UNICODE;NOMINMAX;$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
+    <AdditionalOptions>/std:c++20 /Zc:__cplusplus</AdditionalOptions>
+  </PropertyGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="GameManager.cpp" />
+    <ClCompile Include="Launcher.cpp" />
+    <ClInclude Include="GameManager.h" />
+    <ClInclude Include="Launcher.h" />
+    <None Include="Main.qml" />
+    <None Include="CMakeLists.txt" />
+    <None Include="games.json" />
+    <None Include="build-vs.cmd" />
+    <None Include="README.md" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>
