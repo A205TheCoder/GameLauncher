@@ -10,7 +10,7 @@ Developed as a Hack Club project by A205.
 
 ## What was hard to built
 
--It was for the hovering background it was not changing and cheating entire app.
+-It was for the hovering background it was not changing and changing entire app not one section of app.
 
 
 ## Features
