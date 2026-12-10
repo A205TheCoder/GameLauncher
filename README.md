@@ -4,6 +4,15 @@ A modern, lightweight desktop game launcher built using C++, Qt 6 and QML. GameL
 
 Developed as a Hack Club project by A205.
 
+## Why I  Built this
+
+-To easy access to game launcher gamers have don't have change to another launcher in order to play games.
+
+## What was hard to built
+
+-It was for the hovering background it was not changing and cheating entire app.
+
+
 ## Features
 
 - Modern dark-themed user interface with purple accents.
@@ -23,7 +32,7 @@ Developed as a Hack Club project by A205.
 
 ![GameLauncher Screenshot](screenshots/GameLauncher.png)
 
-## Technologies Used
+## How I build this
 
 | Technology | Purpose |
 |---|---|
